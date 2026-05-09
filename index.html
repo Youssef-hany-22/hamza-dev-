@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-lang="ar">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Hamza Dev — نصمم مواقع احترافية تساعدك تنجح. تصميم UI، تطوير React، تحسين الأداء."/>
+  <meta name="keywords" content="تصميم مواقع, تطوير ويب, React, UI UX, Hamza Dev"/>
+  <meta property="og:title" content="Hamza Dev | تصميم وتطوير مواقع"/>
+  <meta property="og:description" content="نصمم مواقع احترافية تساعدك تنجح"/>
+  <title>Hamza Dev | تصميم وتطوير مواقع احترافية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./style/style.css">
+ 
+</head>
+<body>
+
+<div id="spb" aria-hidden="true"></div>
+
+<div class="orbs" aria-hidden="true">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nw">
+    <a href="#home" class="n-logo" aria-label="Hamza Dev">
+      <div class="n-logo-mk" aria-hidden="true">H</div>
+      <span>Hamza</span>&nbsp;Dev
+    </a>
+    <ul class="n-links" role="list">
+      <li><a href="#home"        data-ar="الرئيسية"   data-en="Home">الرئيسية</a></li>
+      <li><a href="#about"       data-ar="من نحن"     data-en="About">من نحن</a></li>
+      <li><a href="#services"    data-ar="الخدمات"    data-en="Services">الخدمات</a></li>
+      <li><a href="#portfolio"   data-ar="أعمالنا"    data-en="Portfolio">أعمالنا</a></li>
+      <li><a href="#pricing"     data-ar="الأسعار"    data-en="Pricing">الأسعار</a></li>
+      <li><a href="#contact"     data-ar="تواصل"      data-en="Contact">تواصل</a></li>
+    </ul>
+    <div class="n-acts">
+      <button class="n-ico" id="langBtn" aria-label="Toggle language">🌐</button>
+      <button class="n-ico" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+      <a href="#contact" class="n-cta" data-ar="ابدأ الآن" data-en="Start Now">ابدأ الآن</a>
+      <button class="n-burg" id="burg" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="n-drw" id="drw" role="dialog" aria-modal="true">
+  <button class="n-drw-x" id="drwX" aria-label="Close menu">✕</button>
+  <a href="#home"      data-ar="الرئيسية"   data-en="Home">الرئيسية</a>
+  <a href="#about"     data-ar="من نحن"     data-en="About">من نحن</a>
+  <a href="#services"  data-ar="الخدمات"    data-en="Services">الخدمات</a>
+  <a href="#portfolio" data-ar="أعمالنا"    data-en="Portfolio">أعمالنا</a>
+  <a href="#pricing"   data-ar="الأسعار"    data-en="Pricing">الأسعار</a>
+  <a href="#contact"   data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+  <a href="#contact" class="n-cta" style="margin-top:14px;text-align:center"
+     data-ar="ابدأ الآن" data-en="Start Now">ابدأ الآن</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="home" class="hero">
+  <div class="hg">
+    <div>
+      <div class="h-pill">
+        <span class="h-dot" aria-hidden="true"></span>
+        <span data-ar="متاح للعمل الآن" data-en="Available for work now">متاح للعمل الآن</span>
+      </div>
+      <h1 class="h1">
+        <span data-ar="نصمم مواقع" data-en="We Design">نصمم مواقع</span><br/>
+        <em data-ar="احترافية" data-en="Professional">احترافية</em><br/>
+        <span data-ar="تساعدك تنجح" data-en="That Help You Succeed">تساعدك تنجح</span>
+      </h1>
+      <p class="h-sub" data-ar="نبني تجارب رقمية استثنائية بدمج التصميم الإبداعي مع التطوير المتقدم لتحقق أهدافك وتبهر عملاءك في أول لحظة."
+         data-en="We build exceptional digital experiences by merging creative design with advanced development to achieve your goals and impress clients.">
+        نبني تجارب رقمية استثنائية بدمج التصميم الإبداعي مع التطوير المتقدم لتحقق أهدافك وتبهر عملاءك في أول لحظة.
+      </p>
+      <div class="h-btns">
+        <a href="#contact" class="btn-p">
+          <span data-ar="ابدأ مشروعك" data-en="Start Your Project">ابدأ مشروعك</span>
+          <span aria-hidden="true">🚀</span>
+        </a>
+        <a href="#portfolio" class="btn-s">
+          <span aria-hidden="true">▶</span>
+          <span data-ar="شاهد أعمالنا" data-en="View Our Work">شاهد أعمالنا</span>
+        </a>
+      </div>
+      <div class="h-stats" role="list">
+        <div class="h-stat" role="listitem"><strong>+50</strong><span data-ar="مشروع منجز" data-en="Projects Done">مشروع منجز</span></div>
+        <div class="h-stat" role="listitem"><strong>+35</strong><span data-ar="عميل سعيد" data-en="Happy Clients">عميل سعيد</span></div>
+        <div class="h-stat" role="listitem"><strong>3+</strong><span data-ar="سنوات خبرة" data-en="Years Exp.">سنوات خبرة</span></div>
+        <div class="h-stat" role="listitem"><strong>100%</strong><span data-ar="رضا العملاء" data-en="Satisfaction">رضا العملاء</span></div>
+      </div>
+    </div>
+
+    <div class="h-vis" aria-hidden="true">
+      <div class="h-ring"></div>
+      <div class="h-card">
+        <div class="h-card-top">
+          <div class="h-ava">HD</div>
+          <div class="h-meta"><h4>مشروع جديد</h4><p>Hamza Dev Studio</p></div>
+          <span class="h-chip">مكتمل ✓</span>
+        </div>
+        <div class="h-pl"><span>تقدم المشروع</span><span>92%</span></div>
+        <div class="h-pt"><div class="h-pf" style="width:92%"></div></div>
+        <div class="h-mg">
+          <div class="h-mc"><div class="ico">🎨</div><p>UI Design</p><b>Done</b></div>
+          <div class="h-mc"><div class="ico">⚡</div><p>Performance</p><b>98/100</b></div>
+          <div class="h-mc"><div class="ico">📱</div><p>Responsive</p><b>All</b></div>
+          <div class="h-mc"><div class="ico">🔐</div><p>SEO Score</p><b>A+</b></div>
+        </div>
+      </div>
+      <div class="h-fl h-fl-a">⭐ <span>5.0 تقييم العملاء</span></div>
+      <div class="h-fl h-fl-b">🏆 <span>Top Rated Dev</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services" class="sec sbg">
+  <div class="wr">
+    <div class="shead c reveal">
+      <div class="chip">⚡ <span data-ar="خدماتنا" data-en="Our Services">خدماتنا</span></div>
+      <h2 class="stitle" data-ar="ماذا نقدم لك؟" data-en="What We Offer">ماذا نقدم لك؟</h2>
+      <p class="ssub" data-ar="نوفر حلولاً رقمية متكاملة تبدأ من التصميم الإبداعي وتصل إلى التطوير الاحترافي وتحسين الأداء."
+         data-en="We provide complete digital solutions from creative design to professional development and performance optimization.">
+        نوفر حلولاً رقمية متكاملة تبدأ من التصميم الإبداعي وتصل إلى التطوير الاحترافي وتحسين الأداء.
+      </p>
+    </div>
+    <div class="sgrid">
+      <div class="svc sv1 reveal d1" tabindex="0" role="article">
+        <div class="svc-num" aria-hidden="true">01</div>
+        <div class="svc-ico" aria-hidden="true">🎨</div>
+        <h3 class="svc-title" data-ar="تصميم واجهات UI" data-en="UI Interface Design">تصميم واجهات UI</h3>
+        <p class="svc-desc" data-ar="نصمم واجهات مستخدم عصرية تركز على تجربة المستخدم وتحقق التفاعل الأمثل مع جمهورك المستهدف."
+           data-en="We design modern interfaces focused on UX to achieve optimal engagement with your target audience.">
+          نصمم واجهات مستخدم عصرية تركز على تجربة المستخدم وتحقق التفاعل الأمثل مع جمهورك المستهدف.
+        </p>
+        <span class="svc-lnk"><span data-ar="اعرف أكثر" data-en="Learn more">اعرف أكثر</span> →</span>
+      </div>
+      <div class="svc sv2 reveal d2" tabindex="0" role="article">
+        <div class="svc-num" aria-hidden="true">02</div>
+        <div class="svc-ico" aria-hidden="true">⚛️</div>
+        <h3 class="svc-title" data-ar="تطوير مواقع React" data-en="React Development">تطوير مواقع React</h3>
+        <p class="svc-desc" data-ar="نطور تطبيقات ويب حديثة باستخدام React.js مع أفضل الممارسات لضمان السرعة والموثوقية."
+           data-en="We develop modern web apps using React.js with best practices to ensure speed and reliability.">
+          نطور تطبيقات ويب حديثة باستخدام React.js مع أفضل الممارسات لضمان السرعة والموثوقية.
+        </p>
+        <span class="svc-lnk"><span data-ar="اعرف أكثر" data-en="Learn more">اعرف أكثر</span> →</span>
+      </div>
+      <div class="svc sv3 reveal d3" tabindex="0" role="article">
+        <div class="svc-num" aria-hidden="true">03</div>
+        <div class="svc-ico" aria-hidden="true">🚀</div>
+        <h3 class="svc-title" data-ar="تحسين الأداء" data-en="Performance Optimization">تحسين الأداء</h3>
+        <p class="svc-desc" data-ar="نحلل ونحسّن أداء موقعك لتحقيق أعلى درجات Google PageSpeed وتجربة تصفح سلسة."
+           data-en="We analyze and optimize your site to achieve the highest Google PageSpeed scores.">
+          نحلل ونحسّن أداء موقعك لتحقيق أعلى درجات Google PageSpeed وتجربة تصفح سلسة.
+        </p>
+        <span class="svc-lnk"><span data-ar="اعرف أكثر" data-en="Learn more">اعرف أكثر</span> →</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about" class="sec">
+  <div class="wr">
+    <div class="agrid">
+      <div class="reveal">
+        <div class="chip">👋 <span data-ar="من نحن" data-en="About Us">من نحن</span></div>
+        <h2 class="stitle" data-ar="نبني المستقبل الرقمي" data-en="We Build the Digital Future">نبني المستقبل الرقمي</h2>
+        <p class="ssub" data-ar="Hamza Dev استوديو متخصص في تصميم وتطوير المواقع. نجمع بين الإبداع والتقنية لنقدم حلولاً رقمية تلبي احتياجاتك وتتجاوز توقعاتك."
+           data-en="Hamza Dev is a studio specializing in website design and development. We combine creativity and tech to exceed your expectations.">
+          Hamza Dev استوديو متخصص في تصميم وتطوير المواقع. نجمع بين الإبداع والتقنية لنقدم حلولاً رقمية تلبي احتياجاتك وتتجاوز توقعاتك.
+        </p>
+        <div class="a-feats">
+          <div class="a-feat">
+            <div class="a-feat-ico">🎯</div>
+            <div>
+              <h4 data-ar="تصميم يركز على الهدف" data-en="Goal-Focused Design">تصميم يركز على الهدف</h4>
+              <p data-ar="كل تصميم نبتكره يخدم هدفك التجاري ويحقق نتائج قابلة للقياس."
+                 data-en="Every design serves your business goal and delivers measurable results.">كل تصميم نبتكره يخدم هدفك التجاري ويحقق نتائج قابلة للقياس.</p>
+            </div>
+          </div>
+          <div class="a-feat">
+            <div class="a-feat-ico">💡</div>
+            <div>
+              <h4 data-ar="حلول إبداعية ومبتكرة" data-en="Creative & Innovative">حلول إبداعية ومبتكرة</h4>
+              <p data-ar="نستخدم أحدث التقنيات لبناء مواقع مميزة تبرز وسط المنافسة."
+                 data-en="We use the latest technologies to build distinctive websites that stand out.">نستخدم أحدث التقنيات لبناء مواقع مميزة تبرز وسط المنافسة.</p>
+            </div>
+          </div>
+          <div class="a-feat">
+            <div class="a-feat-ico">🤝</div>
+            <div>
+              <h4 data-ar="شراكة طويلة الأمد" data-en="Long-term Partnership">شراكة طويلة الأمد</h4>
+              <p data-ar="نؤمن ببناء علاقات مستدامة ونقدم الدعم المستمر بعد الإطلاق."
+                 data-en="We believe in lasting relationships with ongoing support after launch.">نؤمن ببناء علاقات مستدامة ونقدم الدعم المستمر بعد الإطلاق.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="a-vis reveal d2">
+        <div class="a-card">
+          <h3 data-ar="مستوى خبرتنا التقنية" data-en="Our Technical Expertise">مستوى خبرتنا التقنية</h3>
+          <div class="skbs">
+            <div class="skb"><div class="skb-hd"><span>UI / UX Design</span><span>95%</span></div>
+              <div class="skb-tr"><div class="skb-fl" style="--w:95%"></div></div></div>
+            <div class="skb"><div class="skb-hd"><span>React.js</span><span>90%</span></div>
+              <div class="skb-tr"><div class="skb-fl" style="--w:90%"></div></div></div>
+            <div class="skb"><div class="skb-hd"><span>CSS / Tailwind</span><span>93%</span></div>
+              <div class="skb-tr"><div class="skb-fl" style="--w:93%"></div></div></div>
+            <div class="skb"><div class="skb-hd"><span>Performance / SEO</span><span>88%</span></div>
+              <div class="skb-tr"><div class="skb-fl" style="--w:88%"></div></div></div>
+            <div class="skb"><div class="skb-hd"><span>Next.js</span><span>85%</span></div>
+              <div class="skb-tr"><div class="skb-fl" style="--w:85%"></div></div></div>
+          </div>
+          <div class="ttags">
+            <span class="ttag">HTML5</span><span class="ttag">CSS3</span>
+            <span class="ttag">React</span><span class="ttag">Next.js</span>
+            <span class="ttag">Figma</span><span class="ttag">Tailwind</span>
+            <span class="ttag">Git</span><span class="ttag">TypeScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PORTFOLIO ═══ -->
+<section id="portfolio" class="sec pbg">
+  <div class="wr">
+    <div class="shead c reveal">
+      <div class="chip">💼 <span data-ar="أعمالنا" data-en="Portfolio">أعمالنا</span></div>
+      <h2 class="stitle" data-ar="مشاريع نفخر بها" data-en="Projects We're Proud Of">مشاريع نفخر بها</h2>
+      <p class="ssub" data-ar="نماذج من أعمالنا الحديثة التي تعكس مستوى الجودة والإبداع."
+         data-en="Samples of our recent work reflecting our quality and creativity.">
+        نماذج من أعمالنا الحديثة التي تعكس مستوى الجودة والإبداع.
+      </p>
+    </div>
+    <div class="pgrid">
+      <article class="pc pp1 reveal d1">
+        <div class="pc-thumb">
+          <div class="pc-bg" aria-label="Fashion store">🛒</div>
+          <div class="pc-ov"><a href="#" aria-label="Live preview">🔗</a><a href="#" aria-label="Source">💻</a></div>
+        </div>
+        <div class="pc-body">
+          <span class="pc-tag" data-ar="تجارة إلكترونية" data-en="E-Commerce">تجارة إلكترونية</span>
+          <h3 class="pc-title" data-ar="متجر أزياء راقية" data-en="Premium Fashion Store">متجر أزياء راقية</h3>
+          <p class="pc-desc" data-ar="متجر إلكتروني متكامل بواجهة عصرية وتجربة تسوق سلسة مع دعم متعدد العملات."
+             data-en="Full e-commerce store with modern UI and smooth shopping, multi-currency support.">
+            متجر إلكتروني متكامل بواجهة عصرية وتجربة تسوق سلسة مع دعم متعدد العملات.
+          </p>
+        </div>
+      </article>
+      <article class="pc pp2 reveal d2">
+        <div class="pc-thumb">
+          <div class="pc-bg" aria-label="Dashboard">📊</div>
+          <div class="pc-ov"><a href="#" aria-label="Live preview">🔗</a><a href="#" aria-label="Source">💻</a></div>
+        </div>
+        <div class="pc-body">
+          <span class="pc-tag" data-ar="لوحة تحكم" data-en="Dashboard">لوحة تحكم</span>
+          <h3 class="pc-title" data-ar="نظام إدارة بيانات" data-en="Data Management System">نظام إدارة بيانات</h3>
+          <p class="pc-desc" data-ar="لوحة تحكم تفاعلية مع رسوم بيانية حية وتقارير متقدمة لاتخاذ القرار."
+             data-en="Interactive dashboard with live charts and advanced reports for decision-making.">
+            لوحة تحكم تفاعلية مع رسوم بيانية حية وتقارير متقدمة لاتخاذ القرار.
+          </p>
+        </div>
+      </article>
+      <article class="pc pp3 reveal d3">
+        <div class="pc-thumb">
+          <div class="pc-bg" aria-label="Real estate">🏢</div>
+          <div class="pc-ov"><a href="#" aria-label="Live preview">🔗</a><a href="#" aria-label="Source">💻</a></div>
+        </div>
+        <div class="pc-body">
+          <span class="pc-tag" data-ar="صفحة هبوط" data-en="Landing Page">صفحة هبوط</span>
+          <h3 class="pc-title" data-ar="موقع شركة عقارات" data-en="Real Estate Website">موقع شركة عقارات</h3>
+          <p class="pc-desc" data-ar="موقع احترافي مع البحث المتقدم وعرض العقارات بشكل جذاب وتفاعلي."
+             data-en="Professional site with advanced search and attractive interactive property listings.">
+            موقع احترافي مع البحث المتقدم وعرض العقارات بشكل جذاب وتفاعلي.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials" class="sec">
+  <div class="wr">
+    <div class="shead c reveal">
+      <div class="chip">💬 <span data-ar="آراء العملاء" data-en="Client Reviews">آراء العملاء</span></div>
+      <h2 class="stitle" data-ar="ماذا يقول عملاؤنا؟" data-en="What Our Clients Say">ماذا يقول عملاؤنا؟</h2>
+      <p class="ssub" data-ar="ثقة عملائنا هي أكبر إنجازاتنا. إليك بعض تجاربهم الحقيقية معنا."
+         data-en="Our clients' trust is our greatest achievement. Here are their real experiences.">
+        ثقة عملائنا هي أكبر إنجازاتنا. إليك بعض تجاربهم الحقيقية معنا.
+      </p>
+    </div>
+    <div class="tgrid">
+      <div class="tc reveal d1">
+        <div class="tc-stars">⭐⭐⭐⭐⭐</div>
+        <p class="tc-txt" data-ar='"Hamza Dev حوّل فكرتي البسيطة إلى موقع احترافي مذهل. الجودة والاحترافية عالية جداً، وتم التسليم قبل الموعد المحدد!"'
+           data-en='"Hamza Dev transformed my simple idea into an amazing professional website. High quality, delivered ahead of schedule!"'>
+          "Hamza Dev حوّل فكرتي البسيطة إلى موقع احترافي مذهل. الجودة والاحترافية عالية جداً، وتم التسليم قبل الموعد المحدد!"
+        </p>
+        <div class="tc-auth">
+          <div class="tc-ava ta1">أ</div>
+          <div>
+            <div class="tc-name" data-ar="أحمد الشمري" data-en="Ahmed Al-Shamri">أحمد الشمري</div>
+            <div class="tc-role" data-ar="مؤسس متجر إلكتروني" data-en="E-commerce Founder">مؤسس متجر إلكتروني</div>
+          </div>
+        </div>
+      </div>
+      <div class="tc reveal d2">
+        <div class="tc-stars">⭐⭐⭐⭐⭐</div>
+        <p class="tc-txt" data-ar='"تعاملت مع حمزة في تطوير لوحة تحكم معقدة. فهم متطلباتي بدقة ونفّذها باحتراف. سأتعامل معه مجدداً بكل تأكيد."'
+           data-en='"I worked with Hamza on a complex dashboard. He understood my requirements and executed professionally. Will definitely work with him again."'>
+          "تعاملت مع حمزة في تطوير لوحة تحكم معقدة. فهم متطلباتي بدقة ونفّذها باحتراف. سأتعامل معه مجدداً بكل تأكيد."
+        </p>
+        <div class="tc-auth">
+          <div class="tc-ava ta2">س</div>
+          <div>
+            <div class="tc-name" data-ar="سارة المحمد" data-en="Sara Al-Mohammed">سارة المحمد</div>
+            <div class="tc-role" data-ar="مديرة شركة تقنية" data-en="Tech Company Manager">مديرة شركة تقنية</div>
+          </div>
+        </div>
+      </div>
+      <div class="tc reveal d3">
+        <div class="tc-stars">⭐⭐⭐⭐⭐</div>
+        <p class="tc-txt" data-ar='"موقعنا العقاري يحصل الآن على ضعف الزيارات بعد إعادة تصميمه. التصميم جذاب والأداء ممتاز. شكراً Hamza Dev!"'
+           data-en='"Our real estate website now gets double the traffic after the redesign. Great design and excellent performance. Thank you Hamza Dev!"'>
+          "موقعنا العقاري يحصل الآن على ضعف الزيارات بعد إعادة تصميمه. التصميم جذاب والأداء ممتاز. شكراً Hamza Dev!"
+        </p>
+        <div class="tc-auth">
+          <div class="tc-ava ta3">م</div>
+          <div>
+            <div class="tc-name" data-ar="محمد الزهراني" data-en="Mohammed Al-Zahrani">محمد الزهراني</div>
+            <div class="tc-role" data-ar="مدير شركة عقارات" data-en="Real Estate Director">مدير شركة عقارات</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<section id="pricing" class="sec pricbg">
+  <div class="wr">
+    <div class="shead c reveal">
+      <div class="chip">💰 <span data-ar="الأسعار" data-en="Pricing">الأسعار</span></div>
+      <h2 class="stitle" data-ar="باقات تناسب جميع الاحتياجات" data-en="Plans for Every Need">باقات تناسب جميع الاحتياجات</h2>
+      <p class="ssub" data-ar="أسعار شفافة وواضحة بدون رسوم خفية. اختر الباقة التي تناسب مشروعك."
+         data-en="Clear pricing with no hidden fees. Choose the plan that fits your project.">
+        أسعار شفافة وواضحة بدون رسوم خفية. اختر الباقة التي تناسب مشروعك.
+      </p>
+    </div>
+    <div class="pricgrid">
+      <div class="pric reveal d1">
+        <div class="pric-ico">🌱</div>
+        <div class="pric-name" data-ar="باقة المبتدئ" data-en="Starter">باقة المبتدئ</div>
+        <div class="pric-price">$299</div>
+        <div class="pric-period" data-ar="لمرة واحدة" data-en="One-time">لمرة واحدة</div>
+        <div class="pric-div"></div>
+        <div class="pric-feats">
+          <div class="pric-feat">✅ <span data-ar="موقع 5 صفحات" data-en="5-page website">موقع 5 صفحات</span></div>
+          <div class="pric-feat">✅ <span data-ar="تصميم متجاوب" data-en="Responsive design">تصميم متجاوب</span></div>
+          <div class="pric-feat">✅ <span data-ar="تحسين SEO أساسي" data-en="Basic SEO">تحسين SEO أساسي</span></div>
+          <div class="pric-feat">✅ <span data-ar="نموذج تواصل" data-en="Contact form">نموذج تواصل</span></div>
+          <div class="pric-feat" style="opacity:.45">❌ <span data-ar="لوحة تحكم" data-en="Dashboard">لوحة تحكم</span></div>
+          <div class="pric-feat" style="opacity:.45">❌ <span data-ar="دعم مستمر" data-en="Ongoing support">دعم مستمر</span></div>
+        </div>
+        <button class="pric-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+                data-ar="ابدأ الآن" data-en="Get Started">ابدأ الآن</button>
+      </div>
+
+      <div class="pric feat reveal d2">
+        <span class="pric-badge" data-ar="الأكثر طلباً" data-en="Most Popular">الأكثر طلباً</span>
+        <div class="pric-ico">🚀</div>
+        <div class="pric-name" data-ar="باقة الاحترافي" data-en="Pro Plan">باقة الاحترافي</div>
+        <div class="pric-price">$699</div>
+        <div class="pric-period" data-ar="لمرة واحدة" data-en="One-time">لمرة واحدة</div>
+        <div class="pric-div"></div>
+        <div class="pric-feats">
+          <div class="pric-feat">✅ <span data-ar="موقع 10 صفحات" data-en="10-page website">موقع 10 صفحات</span></div>
+          <div class="pric-feat">✅ <span data-ar="تصميم متجاوب متقدم" data-en="Advanced responsive">تصميم متجاوب متقدم</span></div>
+          <div class="pric-feat">✅ <span data-ar="SEO كامل + انيميشن" data-en="Full SEO + animations">SEO كامل + انيميشن</span></div>
+          <div class="pric-feat">✅ <span data-ar="لوحة تحكم بسيطة" data-en="Simple dashboard">لوحة تحكم بسيطة</span></div>
+          <div class="pric-feat">✅ <span data-ar="دعم 3 أشهر" data-en="3-month support">دعم 3 أشهر</span></div>
+          <div class="pric-feat">✅ <span data-ar="تسليم سريع" data-en="Fast delivery">تسليم سريع</span></div>
+        </div>
+        <button class="pric-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+                data-ar="احصل عليها الآن" data-en="Get This Plan">احصل عليها الآن</button>
+      </div>
+
+      <div class="pric reveal d3">
+        <div class="pric-ico">🏆</div>
+        <div class="pric-name" data-ar="باقة المؤسسات" data-en="Enterprise">باقة المؤسسات</div>
+        <div class="pric-price" style="font-size:1.6rem" data-ar="تواصل معنا" data-en="Custom">تواصل معنا</div>
+        <div class="pric-period" data-ar="سعر مخصص" data-en="Custom pricing">سعر مخصص</div>
+        <div class="pric-div"></div>
+        <div class="pric-feats">
+          <div class="pric-feat">✅ <span data-ar="صفحات غير محدودة" data-en="Unlimited pages">صفحات غير محدودة</span></div>
+          <div class="pric-feat">✅ <span data-ar="تصميم مخصص كامل" data-en="Fully custom design">تصميم مخصص كامل</span></div>
+          <div class="pric-feat">✅ <span data-ar="تطوير React كامل" data-en="Full React dev">تطوير React كامل</span></div>
+          <div class="pric-feat">✅ <span data-ar="لوحة تحكم متقدمة" data-en="Advanced dashboard">لوحة تحكم متقدمة</span></div>
+          <div class="pric-feat">✅ <span data-ar="تكامل API خارجية" data-en="API integration">تكامل API خارجية</span></div>
+          <div class="pric-feat">✅ <span data-ar="دعم مستمر" data-en="Ongoing support">دعم مستمر</span></div>
+        </div>
+        <button class="pric-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"
+                data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact" class="sec">
+  <div class="wr">
+    <div class="shead c reveal">
+      <div class="chip">✉️ <span data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</span></div>
+      <h2 class="stitle" data-ar="لديك مشروع؟ نتحدث!" data-en="Got a Project? Let's Talk!">لديك مشروع؟ نتحدث!</h2>
+      <p class="ssub" data-ar="نحن هنا للإجابة على استفساراتك. تواصل الآن وسنرد خلال 24 ساعة."
+         data-en="We're here to answer your questions. Reach out now and we'll reply within 24 hours.">
+        نحن هنا للإجابة على استفساراتك. تواصل الآن وسنرد خلال 24 ساعة.
+      </p>
+    </div>
+    <div class="cgrid">
+      <div class="reveal">
+        <div class="chip" style="margin-bottom:22px;">📍 <span data-ar="معلومات التواصل" data-en="Contact Info">معلومات التواصل</span></div>
+        <div class="ci-cards">
+          <div class="ci">
+            <div class="ci-ico">📧</div>
+            <div><h4>Email</h4><p>hamza@hamzadev.com</p></div>
+          </div>
+          <div class="ci">
+            <div class="ci-ico">📱</div>
+            <div><h4 data-ar="واتساب / هاتف" data-en="WhatsApp / Phone">واتساب / هاتف</h4><p>+213 XXX XXX XXX</p></div>
+          </div>
+          <div class="ci">
+            <div class="ci-ico">🌍</div>
+            <div><h4 data-ar="الموقع" data-en="Location">الموقع</h4>
+              <p data-ar="متاح للعمل عن بُعد عالمياً" data-en="Available worldwide for remote work">متاح للعمل عن بُعد عالمياً</p></div>
+          </div>
+          <div class="ci">
+            <div class="ci-ico">⏰</div>
+            <div><h4 data-ar="ساعات العمل" data-en="Working Hours">ساعات العمل</h4>
+              <p data-ar="السبت – الخميس | 9ص – 7م" data-en="Sat – Thu | 9AM – 7PM">السبت – الخميس | 9ص – 7م</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal d2">
+        <div class="cfc">
+          <div id="fw">
+            <h3 style="font-size:1.1rem;font-weight:800;color:var(--tx);margin-bottom:26px"
+                data-ar="أرسل رسالتك" data-en="Send Your Message">أرسل رسالتك</h3>
+            <form id="cf" novalidate>
+              <div class="fg">
+                <label class="fl" for="cn" data-ar="الاسم الكامل *" data-en="Full Name *">الاسم الكامل *</label>
+                <input class="fi" type="text" id="cn" name="name" placeholder="مثال: أحمد محمد" autocomplete="name"/>
+                <p class="ferr" id="ne" role="alert" data-ar="الاسم مطلوب (3 أحرف على الأقل)" data-en="Name required (min 3 chars)">الاسم مطلوب (3 أحرف على الأقل)</p>
+              </div>
+              <div class="fg">
+                <label class="fl" for="ce" data-ar="البريد الإلكتروني *" data-en="Email *">البريد الإلكتروني *</label>
+                <input class="fi" type="email" id="ce" name="email" placeholder="you@example.com" autocomplete="email"/>
+                <p class="ferr" id="ee" role="alert" data-ar="أدخل بريد إلكتروني صحيح" data-en="Enter a valid email">أدخل بريد إلكتروني صحيح</p>
+              </div>
+              <div class="fg">
+                <label class="fl" for="cm" data-ar="رسالتك *" data-en="Your Message *">رسالتك *</label>
+                <textarea class="fta" id="cm" name="message" placeholder="أخبرنا عن مشروعك..."></textarea>
+                <p class="ferr" id="me" role="alert" data-ar="الرسالة مطلوبة (20 حرف على الأقل)" data-en="Message required (min 20 chars)">الرسالة مطلوبة (20 حرف على الأقل)</p>
+              </div>
+              <button type="submit" class="fsub" id="fb">
+                <div class="spin" aria-hidden="true"></div>
+                <span class="blbl" data-ar="إرسال الرسالة 🚀" data-en="Send Message 🚀">إرسال الرسالة 🚀</span>
+              </button>
+            </form>
+          </div>
+          <div class="fok" id="fo" aria-live="polite">
+            <span class="fok-ico">🎉</span>
+            <h3 data-ar="تم الإرسال بنجاح!" data-en="Sent Successfully!">تم الإرسال بنجاح!</h3>
+            <p data-ar="شكراً لتواصلك معنا. سنرد عليك قريباً." data-en="Thanks for reaching out. We'll reply soon.">شكراً لتواصلك معنا. سنرد عليك قريباً.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer" role="contentinfo">
+  <div class="wr">
+    <div class="fgrid">
+      <div class="fbrand">
+        <div class="flogo"><span>Hamza</span> Dev</div>
+        <p data-ar="نبني مواقع احترافية تساعد الأعمال على النمو في العالم الرقمي. تصميم مبتكر وتطوير متقدم بمعايير عالمية."
+           data-en="We build professional websites that help businesses grow digitally. Innovative design and advanced development.">
+          نبني مواقع احترافية تساعد الأعمال على النمو في العالم الرقمي. تصميم مبتكر وتطوير متقدم بمعايير عالمية.
+        </p>
+        <div class="fsoc" role="list" aria-label="Social media">
+          <a href="#" role="listitem" aria-label="GitHub">🐙</a>
+          <a href="#" role="listitem" aria-label="LinkedIn">💼</a>
+          <a href="#" role="listitem" aria-label="Twitter">🐦</a>
+          <a href="#" role="listitem" aria-label="Instagram">📷</a>
+          <a href="#" role="listitem" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h4 data-ar="الصفحات" data-en="Pages">الصفحات</h4>
+        <ul>
+          <li><a href="#home"        data-ar="الرئيسية"   data-en="Home">الرئيسية</a></li>
+          <li><a href="#about"       data-ar="من نحن"     data-en="About">من نحن</a></li>
+          <li><a href="#services"    data-ar="الخدمات"    data-en="Services">الخدمات</a></li>
+          <li><a href="#portfolio"   data-ar="الأعمال"    data-en="Portfolio">الأعمال</a></li>
+          <li><a href="#pricing"     data-ar="الأسعار"    data-en="Pricing">الأسعار</a></li>
+          <li><a href="#contact"     data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4 data-ar="الخدمات" data-en="Services">الخدمات</h4>
+        <ul>
+          <li><a href="#services" data-ar="تصميم UI/UX"  data-en="UI/UX Design">تصميم UI/UX</a></li>
+          <li><a href="#services" data-ar="تطوير React"  data-en="React Dev">تطوير React</a></li>
+          <li><a href="#services" data-ar="صفحات هبوط"  data-en="Landing Pages">صفحات هبوط</a></li>
+          <li><a href="#services" data-ar="تحسين SEO"    data-en="SEO">تحسين SEO</a></li>
+          <li><a href="#services" data-ar="تحسين الأداء" data-en="Performance">تحسين الأداء</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4 data-ar="التقنيات" data-en="Tech Stack">التقنيات</h4>
+        <ul>
+          <li><a href="#">React.js</a></li>
+          <li><a href="#">Next.js</a></li>
+          <li><a href="#">Tailwind CSS</a></li>
+          <li><a href="#">TypeScript</a></li>
+          <li><a href="#">Figma</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <p>&copy; 2025 <a href="#home">Hamza Dev</a> —
+        <span data-ar="جميع الحقوق محفوظة" data-en="All rights reserved">جميع الحقوق محفوظة</span>
+      </p>
+      <div class="fbl">
+        <a href="#" data-ar="سياسة الخصوصية"  data-en="Privacy Policy">سياسة الخصوصية</a>
+        <a href="#" data-ar="الشروط والأحكام"  data-en="Terms of Service">الشروط والأحكام</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="btt" aria-label="Back to top">↑</button>
+
+<div class="toast" id="toast" role="alert" aria-live="assertive">
+  <span id="tIco">✅</span>
+  <span id="tTxt"></span>
+</div>
+
+<!-- ═══ JS ═══ -->
+<script src="./js/main.js">
+// (function(){
+//   'use strict';
+//   const H=document.documentElement;
+
+//   /* scroll progress */
+//   const spb=document.getElementById('spb');
+//   const btt=document.getElementById('btt');
+//   const nav=document.getElementById('nav');
+//   const secs=[...document.querySelectorAll('section[id]')];
+//   const nls=[...document.querySelectorAll('.n-links a')];
+
+//   function onScroll(){
+//     const sy=window.scrollY;
+//     const max=document.body.scrollHeight-window.innerHeight;
+//     spb.style.width=(sy/max*100)+'%';
+//     nav.classList.toggle('stuck',sy>50);
+//     btt.classList.toggle('vis',sy>400);
+//     let cur='';
+//     secs.forEach(s=>{if(sy>=s.offsetTop-120) cur=s.id});
+//     nls.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+//   }
+//   window.addEventListener('scroll',onScroll,{passive:true});
+
+//   /* mobile drawer */
+//   const burg=document.getElementById('burg');
+//   const drw=document.getElementById('drw');
+//   const drwX=document.getElementById('drwX');
+//   function openDrw(){drw.classList.add('open');burg.classList.add('open');
+//     burg.setAttribute('aria-expanded','true');document.body.style.overflow='hidden'}
+//   function closeDrw(){drw.classList.remove('open');burg.classList.remove('open');
+//     burg.setAttribute('aria-expanded','false');document.body.style.overflow=''}
+//   burg.addEventListener('click',()=>drw.classList.contains('open')?closeDrw():openDrw());
+//   drwX.addEventListener('click',closeDrw);
+//   drw.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeDrw));
+
+//   /* theme */
+//   const themeBtn=document.getElementById('themeBtn');
+//   let dark=localStorage.getItem('theme')==='dark';
+//   function applyTheme(){
+//     H.setAttribute('data-theme',dark?'dark':'light');
+//     themeBtn.textContent=dark?'☀️':'🌙';
+//   }
+//   applyTheme();
+//   themeBtn.addEventListener('click',()=>{
+//     dark=!dark;localStorage.setItem('theme',dark?'dark':'light');applyTheme();
+//     showToast(dark?'تم تفعيل الوضع الليلي 🌙':'تم تفعيل الوضع النهاري ☀️','🎨');
+//   });
+
+//   /* language */
+//   const langBtn=document.getElementById('langBtn');
+//   let ar=localStorage.getItem('lang')!=='en';
+//   function applyLang(lng){
+//     H.setAttribute('data-lang',lng);H.setAttribute('lang',lng);
+//     H.setAttribute('dir',lng==='ar'?'rtl':'ltr');
+//     document.body.style.fontFamily=lng==='ar'?"'Cairo','Poppins',sans-serif":"'Poppins','Inter',sans-serif";
+//     document.querySelectorAll('[data-ar][data-en]').forEach(el=>{
+//       const t=lng==='ar'?el.dataset.ar:el.dataset.en;
+//       if(el.tagName==='INPUT'||el.tagName==='TEXTAREA') el.placeholder=t;
+//       else el.textContent=t;
+//     });
+//     document.getElementById('cn').placeholder=lng==='ar'?'مثال: أحمد محمد':'e.g. John Smith';
+//     document.getElementById('ce').placeholder='you@example.com';
+//     document.getElementById('cm').placeholder=lng==='ar'?'أخبرنا عن مشروعك...':'Tell us about your project...';
+//   }
+//   applyLang(ar?'ar':'en');
+//   langBtn.addEventListener('click',()=>{
+//     ar=!ar;localStorage.setItem('lang',ar?'ar':'en');
+//     applyLang(ar?'ar':'en');
+//     showToast(ar?'تم التبديل للعربية 🌐':'Switched to English 🌐','🌐');
+//   });
+
+//   /* reveal */
+//   const ro=new IntersectionObserver(entries=>{
+//     entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}});
+//   },{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+//   document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+//   /* skill bars */
+//   const so=new IntersectionObserver(entries=>{
+//     entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');so.unobserve(e.target)}});
+//   },{threshold:.3});
+//   document.querySelectorAll('.skb-fl').forEach(s=>so.observe(s));
+
+//   /* form */
+//   const cf=document.getElementById('cf');
+//   const fb=document.getElementById('fb');
+//   const fw=document.getElementById('fw');
+//   const fo=document.getElementById('fo');
+//   const cn=document.getElementById('cn'),ce=document.getElementById('ce'),cm=document.getElementById('cm');
+//   const ne=document.getElementById('ne'),ee=document.getElementById('ee'),me=document.getElementById('me');
+
+//   function se(i,e){i.classList.add('err');e.classList.add('show')}
+//   function ce2(i,e){i.classList.remove('err');e.classList.remove('show')}
+
+//   cn.addEventListener('input',()=>{if(cn.value.trim().length>=3) ce2(cn,ne)});
+//   ce.addEventListener('input',()=>{if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ce.value)) ce2(ce,ee)});
+//   cm.addEventListener('input',()=>{if(cm.value.trim().length>=20) ce2(cm,me)});
+
+//   cf.addEventListener('submit',ev=>{
+//     ev.preventDefault();
+//     let ok=true;
+//     if(cn.value.trim().length<3){se(cn,ne);ok=false} else ce2(cn,ne);
+//     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(ce.value)){se(ce,ee);ok=false} else ce2(ce,ee);
+//     if(cm.value.trim().length<20){se(cm,me);ok=false} else ce2(cm,me);
+//     if(!ok) return;
+//     fb.classList.add('loading');fb.disabled=true;
+//     setTimeout(()=>{
+//       fb.classList.remove('loading');fb.disabled=false;
+//       fw.style.display='none';fo.classList.add('show');
+//       showToast(H.getAttribute('data-lang')==='ar'?'تم إرسال رسالتك ✅':'Message sent! ✅','🎉');
+//     },1800);
+//   });
+
+//   /* smooth scroll */
+//   document.querySelectorAll('a[href^="#"]').forEach(a=>{
+//     a.addEventListener('click',e=>{
+//       const t=document.querySelector(a.getAttribute('href'));
+//       if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}
+//     });
+//   });
+
+//   /* back to top */
+//   btt.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+//   /* toast */
+//   function showToast(msg,ico='✅'){
+//     const el=document.getElementById('toast');
+//     document.getElementById('tTxt').textContent=msg;
+//     document.getElementById('tIco').textContent=ico;
+//     el.classList.add('show');
+//     clearTimeout(el._t);
+//     el._t=setTimeout(()=>el.classList.remove('show'),3600);
+//   }
+// })();
+</script>
+</body>
+</html>
